@@ -15,3 +15,18 @@ In dit hoofdstuk worden de functionaliteiten voor onze applicaties besproken. Be
 ## Driversystem
 * Facturen ophalen: Op deze pagina worden alle facturen van een gebruiker weergegeven. https://imgur.com/B7wgaSS
 * Facturen bekijken en betalen: Op deze pagina kunnen gebruikers op een knop drukken om een factuur te betalen (als deze nog niet betaald is). Verder kunnen ze hier hun factuur herberekenen.
+
+
+# Ontwerp
+
+In dit hoofdstuk worden onze diagrammen besproken die we gemaakt hebben aan het begin van de proftaak. 
+
+## Systeemdiagram
+
+Via de volgende link kunt u ons systeemdiagram bekijken: https://imgur.com/TIhuLqa
+Onze backend bestaat uit verschillende systemen: Movementsystem (paars), Invoicessystem (geel), Governmentsystem (groen), Usersystem (rood), Driversystem (wit) en Policesystem (roze). Achter de de systemen staan tussen haakjes welke kleur ze hebben in de afbeelding.
+
+* Movementsystem: Het movementsystem bestaat uit MovementRegistrationService en MovementProxy. Het MovementRegistrationService slaat alle gegevens op die binnenkomen via het simulatiesysteem. Verder worden hier nieuwe trackers en nieuwe voertuigen toegevoegd. Het MovementProxysysteem vangt invalid data op en handelt dit af. Klassendiagram: https://imgur.com/cZCRR9R
+* Invoicesystem: In het InvoiceSystem worden facturen gegenereerd voor de gebruiker. De gebruiker kan deze factuur inzien, regenereren en betalen. Verder kunnen er verschillende regio's worden opgeslagen met de prijs per regio. Klassendiagram: https://imgur.com/765r1ud
+* Governmentsystem: In het Governmentsystem kunnen gebruikers worden toegevoegd, verwijderd en aangepast. Klassendiagram: https://imgur.com/2uaprba
+* Usersystem: 

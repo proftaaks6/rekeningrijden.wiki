@@ -29,4 +29,18 @@ Onze backend bestaat uit verschillende systemen: Movementsystem (paars), Invoice
 * Movementsystem: Het movementsystem bestaat uit MovementRegistrationService en MovementProxy. Het MovementRegistrationService slaat alle gegevens op die binnenkomen via het simulatiesysteem. Verder worden hier nieuwe trackers en nieuwe voertuigen toegevoegd. Het MovementProxysysteem vangt invalid data op en handelt dit af. Klassendiagram: https://imgur.com/cZCRR9R
 * Invoicesystem: In het InvoiceSystem worden facturen gegenereerd voor de gebruiker. De gebruiker kan deze factuur inzien, regenereren en betalen. Verder kunnen er verschillende regio's worden opgeslagen met de prijs per regio. Klassendiagram: https://imgur.com/765r1ud
 * Governmentsystem: In het Governmentsystem kunnen gebruikers worden toegevoegd, verwijderd en aangepast. Klassendiagram: https://imgur.com/2uaprba
-* Usersystem: 
+* Usersystem: Hier worden gegevens van een gebruiker opgeslagen en de voertuigen die bij een gebruiker horen. https://imgur.com/omfA9KH
+* Driversystem: Dit is het systeem waar de gebruiker inlogt en zijn facturen kan bekijken.
+Policesystem: In het policesystem wordt bijgehouden waar welk voertuig rijdt en of deze gestolen is. https://imgur.com/E2H7XjG
+
+# Links
+Hieronder de links die van toepassing zijn voor onze proftaak:
+
+## Planning
+https://trello.com/b/7tPAdAr2/sprintplanning
+## Notulen
+https://drive.google.com/drive/folders/1b7fcnaGoPiLx96LsP4pKJBMvc03r4K37 
+## Opleveringen
+https://drive.google.com/open?id=1aA1B5UDrw9MQnl939VJxvQRqRLdT-TF6
+## Broncode
+https://github.com/proftaaks6/rekeningrijden.git

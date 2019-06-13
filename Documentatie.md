@@ -1,5 +1,5 @@
 # Infrastructuur
-Hier een simpel overzicht van onze infrastructuur: ![](https://imgur.com/vMDDNfq) . Later in de documentatie worden de systemen nog wat uitgebreider uitgelegd. De range van de ipadressen loopt van 192.168.24.70 tot 192.168.24.78. De adressen worden dynamisch toegewezen aan de systemen.
+Hier een simpel overzicht van onze infrastructuur: test. Later in de documentatie worden de systemen nog wat uitgebreider uitgelegd. De range van de ipadressen loopt van 192.168.24.70 tot 192.168.24.78. De adressen worden dynamisch toegewezen aan de systemen.
 
 # Functionaliteit
 In dit hoofdstuk worden de functionaliteiten voor onze applicaties besproken. Beide applicaties hebben de functionaliteit voor een gebruiker om in te loggen. 

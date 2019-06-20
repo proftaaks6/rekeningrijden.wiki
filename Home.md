@@ -1,3 +1,8 @@
+### Portal:
+[Overheids systeem](http://192.168.24.72)
+[Rekeningrijder applicatie](http://192.168.24.71)
+Let op: links werken alleen in combinatie met VPN van SecLab
+
 ### Ontwikkeling:
 De applicatie is ontwikkelt in Java Enterprise Edition. Verder heeft elk teamlid gebruikt gemaakt van de IntelliJ Idea IDE. Het project bestaat uit meerdere subsystemen en om deze reden hebben we meerdere losse modules in het project gezet. Door middel van Maven kunnen we belangrijke code tussen modules delen. We draaien het project lokaal in Payara tijdens het ontwikkelen en we gebruiken Docker voor de uiteindelijke deployment van releases.
 ### Project management:
